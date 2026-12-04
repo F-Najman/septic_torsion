@@ -30,7 +30,7 @@ def check(n):
  f=cycles(range(len(classes)),perms[2]);globdeg={i:len(o) for o in globalorbits for i in o}
  table=[{'global_degree':globdeg[o[0]],'residue_degree':len(o)} for o in f]
  if n==57:assert all(r['global_degree']==r['residue_degree'] for r in table if r['residue_degree']<=7)
- if n==65:assert all(r['global_degree']==1 for r in table if r['residue_degree']==1)
+ if n==65:assert all(r['global_degree']==r['residue_degree'] for r in table if r['residue_degree']<=4)
  return {'N':n,'total_cusps':len(classes),'global_orbit_signature':dict(Counter(map(len,globalorbits))),
          'F2_signature':dict(Counter(map(len,f))),'F2_closed_cusps':table,
          'needed_lifts_verified':True}
