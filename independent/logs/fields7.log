@@ -1,0 +1,5 @@
+FIELDLMFDB N=25: polredabs x^7 - x^6 - x^5 + x^4 - x^2 + x + 1 ; disc -184607 (examples.log -184607) ; signature (1,3) ; LMFDB 7.1.184607.1 ; septic fields with |disc| 184607: ['7.1.184607.1']
+FIELDLMFDB N=33: polredabs x^7 - 2*x^6 + 2*x^5 + x^4 - 2*x^3 + 2*x^2 - 1 ; disc 792873 (examples.log 792873) ; signature (3,2) ; LMFDB 7.3.792873.1 ; septic fields with |disc| 792873: ['7.3.792873.1']
+FIELDLMFDB N=36: polredabs x^7 - 2*x^6 + 5*x^5 - 5*x^4 + 7*x^3 - 5*x^2 + 4*x - 2 ; disc -1609956 (examples.log -1609956) ; signature (1,3) ; LMFDB 7.1.1609956.1 ; septic fields with |disc| 1609956: ['7.1.1609956.1']
+FIELDLMFDB N=36: polredabs x^7 - 2*x^6 - x^5 + 2*x^4 + 6*x^3 - 7*x^2 - 2*x + 2 ; disc 3192732 (examples.log 3192732) ; signature (3,2) ; LMFDB 7.3.3192732.1 ; septic fields with |disc| 3192732: ['7.3.3192732.1']
+FIELDS7_DONE

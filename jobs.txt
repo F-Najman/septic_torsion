@@ -142,6 +142,7 @@ logs/counts/X1_2_28_p3.log	magma -n -b check_n28_placecounts.m	complete=true
 
 # ---- independent recomputations (see README) ----
 independent/logs/examples.log	magma -n -b independent/examples7.m	EXAMPLES7_DONE
+independent/logs/fields7.log	python3 independent/fields7.py	FIELDS7_DONE
 independent/logs/X1_25.log	magma -n -b independent/x125_check.m	X125_CHECK_DONE
 independent/logs/X1_33.log	magma -n -b independent/x133_check.m	X133_CHECK_DONE
 independent/logs/placecounts_p2.log	magma -n -b p:=2 D:=7 Ns:=25,27,33,39,45,51,55,57,63,65,69 independent/placecounts.m	PLACECOUNTS_DONE
